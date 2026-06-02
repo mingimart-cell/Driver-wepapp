@@ -1,0 +1,11 @@
+{
+  "name": "Taxi Partner Pilot Panel",
+  "description": "Taxi partner pilot workspace for drivers, supporting live job radar feeds, active navigation, dual wallet balances, completed task logs, and passenger QR validation.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

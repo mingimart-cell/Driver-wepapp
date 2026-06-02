@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand: #22c55e;
+  --color-brand-hover: #16a34a;
+  
+  --color-dark-bg: #09090b;
+  --color-dark-card: #18181b;
+  --color-dark-input: #202024;
+  --color-dark-border: #27272a;
+  --color-dark-text: #fafafa;
+  --color-dark-muted: #a1a1aa;
+  
+  --color-light-bg: #f4f4f5;
+  --color-light-card: #ffffff;
+  --color-light-input: #f4f4f5;
+  --color-light-border: #e4e4e7;
+  --color-light-text: #09090b;
+  --color-light-muted: #71717a;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-dark-bg);
+  color: var(--color-dark-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+/* Light Theme overrides */
+html[data-theme="light"] body {
+  background-color: var(--color-light-bg);
+  color: var(--color-light-text);
+}
+
+/* Base interactive elements */
+input, select, button {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(161, 161, 170, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(161, 161, 170, 0.5);
+}
+
+/* Dynamic spinner animation */
+@keyframes dash {
+  0% {
+    stroke-dashoffset: 187;
+  }
+  50% {
+    stroke-dashoffset: 46.75;
+    transform: rotate(135deg);
+  }
+  100% {
+    stroke-dashoffset: 187;
+    transform: rotate(450deg);
+  }
+}
